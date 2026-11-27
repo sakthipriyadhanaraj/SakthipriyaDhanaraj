@@ -21,7 +21,7 @@ Open to entry-level Java and backend development opportunities.
 
 - **[PayPal Payment Integration](https://github.com/sakthipriyadhanaraj/Payment-integration-system)** — Integrates the PayPal Sandbox Orders API for order creation, buyer approval and capture. Uses MySQL for payment state and Redis for OAuth token caching.
 - **[Employee Management System](https://github.com/sakthipriyadhanaraj/employee-management-system)** — Spring Boot API implementing employee CRUD operations, input validation and layered architecture with an H2 database.
-- **Task Management API** — Spring Boot and MySQL API supporting task creation, retrieval, status updates and deletion. Runs with Docker Compose and was tested using Postman. (Private repository.)
+- **[Task Management API](https://github.com/sakthipriyadhanaraj/Task-management-API)** — Spring Boot REST API with MySQL, Docker Compose, CRUD operations, input validation and HTTP error handling. Tested using Postman.
 
 ### Machine learning
 
